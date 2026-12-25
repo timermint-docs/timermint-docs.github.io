@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://timermint-docs.github.io/sitemap.xml
